@@ -1,58 +1,64 @@
-# Shaik Alla Basha — Personal Portfolio (`bakshu-portfolio`)
+# Shaik Alla Basha — Personal Portfolio
 
-A modern, responsive personal portfolio website built with semantic HTML5, CSS3, and vanilla JavaScript. Designed to showcase my profile, education, technical skills, internship experience, projects, certifications, and contact information.
+A modern, responsive personal portfolio website built with semantic HTML5, CSS3, and vanilla JavaScript. Showcases my profile, education, technical skills, internship experience, projects, certifications, and contact information.
 
-**Live Portfolio URL (GitHub Pages):** [https://bakshucodes.github.io/bakshu-portfolio/](https://bakshucodes.github.io/bakshu-portfolio/)
+**GitHub Repository:** https://github.com/shaikallahbakash420-hash/bakshu-portfolio-
+
+**Live Portfolio:** https://shaikallahbakash420-hash.github.io/bakshu-portfolio-/
 
 ## Project Structure
 
 ```text
 .
-├── index.html                  # Semantic single-page portfolio markup
-├── style.css                   # Mobile-first responsive dark theme styles
-├── script.js                   # Navigation, scroll spy, filters, modal, & contact workflow
-├── README.md                   # Documentation & GitHub Pages setup guide
-├── .nojekyll                   # Serves static files directly on GitHub Pages
+├── index.html
+├── style.css
+├── script.js
+├── README.md
+├── .nojekyll
 └── assets/
-    ├── favicon.svg             # SAB monogram SVG icon
-    └── profile-placeholder.svg # Profile image placeholder (replace with headshot)
+    ├── favicon.svg
+    └── profile-placeholder.svg
 ```
 
 ## Sections Included
 
-1. **Home** — Introduction, headline, profile image placeholder, resume modal, and contact CTA
-2. **About Me** — Background, interests, career goals, and campus involvement
-3. **Education** — B.Tech in Artificial Intelligence & Data Science, Hindustan University, Chennai (2024–2028)
-4. **Technical Skills** — Categorized into Programming Languages, Frontend, Backend, Databases, Developer Tools & Hosting, and AI/ML
-5. **Projects** — Verified projects with interactive category filters (`All`, `AI & ML`, `Web & Systems`)
-6. **Experience** — Existing internship entries preserved accurately without altering dates or completion status
-7. **Certifications** — Placeholder structure awaiting verified credentials
-8. **Contact** — Email (`mailto:` + copy button), phone, GitHub (`github.com/bakshucodes`), LinkedIn placeholder, and validated contact draft form
+1. **Home** — Introduction, headline, profile image placeholder, resume modal, and contact CTA.
+2. **About Me** — Background, interests, career goals, and campus involvement.
+3. **Education** — B.Tech in Artificial Intelligence & Data Science, Hindustan University, Chennai (2024–2028).
+4. **Technical Skills** — Programming languages, frontend, backend, databases, developer tools, hosting, and AI/ML.
+5. **Projects** — Project showcase with interactive category filters.
+6. **Experience** — Internship entries.
+7. **Certifications** — Certification section.
+8. **Contact** — Email, phone, GitHub, LinkedIn, and contact form.
 
-## Placeholders to Update Before Internship Applications
+## Items to Update
 
-- **Profile Photo**: Replace `assets/profile-placeholder.svg` with your headshot (e.g., `assets/profile.jpg`) and update the `<img>` `src` and `alt` in `index.html`.
-- **Resume PDF**: Add your PDF file (e.g., `assets/Shaik_Alla_Basha_Resume.pdf`) and update the hero Resume button in `index.html` to link directly to it.
-- **LinkedIn URL**: Replace the LinkedIn placeholder block in `index.html` with your verified LinkedIn profile URL.
-- **Project Links & Details**: Add GitHub repository URLs for each project card and fill in verified details/stack for **Fault Detection System** (`Project 04`).
-- **Certifications**: Populate `#certifications` with verified certificates, issuing organizations, dates, and credential URLs.
-- **Education Extras**: Optionally add your verified CGPA and relevant coursework in `#education`.
-- **Internship Status**: Confirm whether any `"Present"` dates in `#experience` should be updated with end dates.
+- Replace the profile placeholder with a professional photograph.
+- Add your latest resume PDF.
+- Verify and add your LinkedIn profile URL.
+- Add project repository links and verified project details.
+- Add verified certification details and credential links.
+- Confirm internship dates and completion status.
 
 ## Run Locally
 
-No build tools or package dependencies are required. Start any static HTTP server from the repository root:
+No build tools or package dependencies are required.
 
 ```bash
 python3 -m http.server 8080
 ```
 
-Then open `http://localhost:8080` in your browser.
+Open http://localhost:8080 in your browser.
 
 ## Deploy with GitHub Pages
 
-1. Push the repository root files (`index.html`, `style.css`, `script.js`, `README.md`, `.nojekyll`, `assets/`) to the `main` branch of `bakshucodes/bakshu-portfolio`.
-2. Open **Repository → Settings → Pages** on GitHub.
-3. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
-4. Select branch **`main`** and folder **`/ (root)`**, then click **Save**.
-5. Once the `pages build and deployment` workflow finishes, visit **[https://bakshucodes.github.io/bakshu-portfolio/](https://bakshucodes.github.io/bakshu-portfolio/)**.
+1. Push the website files to the `main` branch.
+2. Open **Repository → Settings → Pages**.
+3. Select **Deploy from a branch**.
+4. Choose branch `main` and folder `/ (root)`.
+5. Click **Save**.
+6. Wait for the GitHub Pages deployment to finish.
+
+---
+
+Built by **Shaik Alla Basha**.
